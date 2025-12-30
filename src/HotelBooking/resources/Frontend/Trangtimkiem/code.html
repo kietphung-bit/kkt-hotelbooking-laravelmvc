@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KKT - Search Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#007BFF",
+              "secondary": "#FF7A59",
+              "background-light": "#F8F9FA",
+              "background-dark": "#101922",
+              "text-light": "#343A40",
+              "text-dark": "#F8F9FA",
+              "neutral-light": "#E9ECEF",
+              "neutral-dark": "#343A40",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="absolute inset-x-0 top-0 h-[600px] w-full bg-cover bg-center" style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(16, 25, 34, 0.9)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCNt523lUwxBsxebhitLWoOhiJY9t_R3NH7cVQSy6HpAN-xYqccNeC009expQzzXhjnKJASclTTthMi5UZAJA9X009T63t94DplyFLV4GTJJnrxZJRmgk4sv6DhEIoPs5p5Td54ez7WVZkVVFpQPsj1rjkvlHkGxtykijIJro06vySbpLEONOA7u-VmsTmoKezEo1-W6a0Zc_aLWkSZwECvl30n5LpAp1BCjK993eYbdddwEhRdpPj0BwB84eVKzScjrFZ05Qb_-bk');">
+<div class="absolute inset-0 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent"></div>
+</div>
+<header class="sticky top-0 z-50 flex items-center justify-center liquid-glass">
+<div class="flex w-full max-w-7xl items-center justify-between px-4 py-3 md:px-6">
+<div class="flex items-center gap-4">
+<a href="../Trangchu/code.html" class="flex items-center gap-4">
+<div class="text-primary size-7">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"></path></svg>
+</div>
+<h2 class="text-xl font-bold tracking-tighter text-text-light dark:text-text-dark">KKT</h2>
+</a>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="../Trangchu/code.html">Trang chủ</a>
+<a class="text-sm font-bold text-primary" href="code.html">Tìm kiếm</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="../trang_hỗ_trợ_2/code.html">Hỗ trợ</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="../trang_về_chúng_tôi/code.html">Về chúng tôi</a>
+</nav>
+<div class="flex items-center gap-2">
+<a href="../Dangnhap/code.html" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 text-sm font-bold border border-neutral-light dark:border-neutral-dark hover:bg-neutral-light/50 dark:hover:bg-neutral-dark/50">
+<span class="truncate">Đăng nhập</span>
+</a>
+<a href="../Dangky/code.html" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">Đăng ký</span>
+</a>
+</div>
+</div>
+</header>
+<main class="relative z-10 flex-1">
+<section class="w-full pt-16 pb-12">
+<div class="container mx-auto max-w-6xl px-4">
+<div class="liquid-glass w-full rounded-xl p-4 shadow-2xl lg:p-3">
+<div class="grid w-full grid-cols-1 items-center gap-3 lg:grid-cols-12">
+<div class="lg:col-span-3">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-text-light/70 dark:text-text-dark/70 z-10">layers</span>
+<select class="form-select h-14 w-full rounded-lg border-none bg-background-light/50 dark:bg-background-dark/50 pl-10 pr-4 text-base text-text-light dark:text-text-dark focus:ring-2 focus:ring-primary appearance-none cursor-pointer">
+<option value="">Chọn tầng</option>
+<option value="1">Tầng 1</option>
+<option value="2">Tầng 2</option>
+<option value="3">Tầng 3</option>
+<option value="4">Tầng 4</option>
+<option value="5">Tầng 5</option>
+</select>
+</div>
+</div>
+<div class="lg:col-span-2">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-text-light/70 dark:text-text-dark/70">calendar_month</span>
+<input class="form-input h-14 w-full rounded-lg border-none bg-background-light/50 dark:bg-background-dark/50 pl-10 pr-4 text-base placeholder:text-text-light/70 dark:placeholder:text-text-dark/70 focus:ring-2 focus:ring-primary" type="text" value="15/08/2024"/>
+</div>
+</div>
+<div class="lg:col-span-2">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-text-light/70 dark:text-text-dark/70">calendar_month</span>
+<input class="form-input h-14 w-full rounded-lg border-none bg-background-light/50 dark:bg-background-dark/50 pl-10 pr-4 text-base placeholder:text-text-light/70 dark:placeholder:text-text-dark/70 focus:ring-2 focus:ring-primary" type="text" value="22/08/2024"/>
+</div>
+</div>
+<div class="lg:col-span-3">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-text-light/70 dark:text-text-dark/70">group</span>
+<input class="form-input h-14 w-full rounded-lg border-none bg-background-light/50 dark:bg-background-dark/50 pl-10 pr-4 text-base placeholder:text-text-light/70 dark:placeholder:text-text-dark/70 focus:ring-2 focus:ring-primary" type="text" value="2 người lớn, 1 phòng"/>
+</div>
+</div>
+<div class="lg:col-span-2">
+<button class="flex h-14 w-full min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-5 text-base font-bold text-white transition-opacity hover:opacity-90">
+<span class="truncate">Tìm kiếm</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-12">
+<div class="container mx-auto max-w-7xl px-4">
+<div class="flex flex-col gap-12 lg:flex-row">
+<aside class="w-full lg:w-1/4">
+<div class="sticky top-28">
+<h3 class="text-xl font-bold">Bộ lọc</h3>
+<div class="mt-6 space-y-6">
+<div>
+<h4 class="font-semibold">Khoảng giá</h4>
+<div class="mt-3">
+<input class="w-full" max="1000" min="0" type="range" value="500"/>
+<div class="mt-2 flex justify-between text-sm">
+<span>0 VNĐ</span>
+<span>1000+ VNĐ</span>
+</div>
+</div>
+</div>
+<div>
+<h4 class="font-semibold">Hạng sao</h4>
+<div class="mt-3 space-y-2">
+<label class="flex items-center">
+<input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/>
+<span class="ml-2 flex items-center text-secondary">
+<span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span>
+</span>
+</label>
+<label class="flex items-center">
+<input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/>
+<span class="ml-2 flex items-center text-secondary">
+<span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span>
+</span>
+</label>
+<label class="flex items-center">
+<input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/>
+<span class="ml-2 flex items-center text-secondary">
+<span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span>
+</span>
+</label>
+</div>
+</div>
+<div>
+<h4 class="font-semibold">Tiện nghi</h4>
+<div class="mt-3 space-y-2">
+<label class="flex items-center"><input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/><span class="ml-2">Wi-Fi miễn phí</span></label>
+<label class="flex items-center"><input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/><span class="ml-2">Hồ bơi</span></label>
+<label class="flex items-center"><input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/><span class="ml-2">Chỗ đỗ xe</span></label>
+<label class="flex items-center"><input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/><span class="ml-2">Thân thiện với thú cưng</span></label>
+</div>
+</div>
+<div>
+<h4 class="font-semibold">Loại chỗ ở</h4>
+<div class="mt-3 space-y-2">
+<label class="flex items-center"><input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/><span class="ml-2">Khách sạn</span></label>
+<label class="flex items-center"><input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/><span class="ml-2">Căn hộ</span></label>
+<label class="flex items-center"><input class="form-checkbox rounded border-neutral-light/70 text-primary focus:ring-primary/50" type="checkbox"/><span class="ml-2">Khu nghỉ dưỡng</span></label>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<div class="w-full lg:w-3/4">
+<div class="mb-6 flex items-center justify-between">
+<h3 class="text-xl font-bold">Phòng hiện được tìm thấy ở KKT</h3>
+<div class="flex items-center gap-2">
+<span class="text-sm">Sắp xếp theo:</span>
+<select class="form-select rounded-lg border-neutral-light/70 bg-transparent text-sm focus:border-primary focus:ring-primary/50 dark:border-neutral-dark/70">
+<option>Mức độ phù hợp</option>
+<option>Giá (thấp đến cao)</option>
+<option>Giá (cao đến thấp)</option>
+<option>Đánh giá</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<div class="liquid-glass flex flex-col overflow-hidden rounded-xl shadow-lg transition-shadow duration-300 hover:shadow-2xl md:flex-row">
+<div class="h-60 w-full bg-cover bg-center md:h-auto md:w-1/3" data-alt="Exterior of a charming hotel in Paris" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBfaXQNnqMiwgdYUmutndxaJZluD3-CJ488ROIiau_wDCxGUws2S18czMKCNTFQElLoVNIZ9AXOJ2lifWMlwfc5bs72edP6rcND3SsNYjqeY-Bu90KAGoPAgYRe8aCbNAgpjb1DAS9klBGyZTME4jnvk2jYC1AV8EfaANmiT2XgX2brWvh08S5wg9KpUZnadtaPaMmHG5OXEtFak6d4klgXkIFOeREErf5LZG_56B0ntZoAzXXLj6y80k7v4e9OCl7_tdbUC2-RC5Q')"></div>
+<div class="flex flex-1 flex-col justify-between p-5 md:flex-row">
+<div class="flex-1">
+<h3 class="text-xl font-bold">Phòng Deluxe</h3>
+<p class="mt-1 flex items-center gap-1 text-sm text-text-light/70 dark:text-text-dark/70"><span class="material-symbols-outlined text-sm">location_on</span>Tầng 3, KKT Hotel</p>
+<div class="mt-2 flex items-center text-secondary">
+<span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star_half</span>
+<span class="ml-2 text-sm text-text-light/70 dark:text-text-dark/70">(4.5/5)</span>
+</div>
+<p class="mt-3 text-sm text-text-light/80 dark:text-text-dark/80">Phòng sang trọng với nội thất hiện đại, view thành phố tuyệt đẹp.</p>
+</div>
+<div class="mt-4 flex flex-col items-start text-right md:mt-0 md:items-end">
+<p class="text-2xl font-bold text-primary">2.500.000 VNĐ<span class="text-base font-normal text-text-light/70 dark:text-text-dark/70">/đêm</span></p>
+<p class="text-sm text-text-light/60 dark:text-text-dark/60">Bao gồm thuế và phí</p>
+<button class="mt-4 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-sm font-bold text-white transition-opacity hover:opacity-90">Xem chi tiết</button>
+</div>
+</div>
+</div>
+<div class="liquid-glass flex flex-col overflow-hidden rounded-xl shadow-lg transition-shadow duration-300 hover:shadow-2xl md:flex-row">
+<div class="h-60 w-full bg-cover bg-center md:h-auto md:w-1/3" data-alt="Modern hotel room with a view of the Eiffel Tower" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD_hK2vWz3tB4zyUZuC6zTm9NVSOgSkRvf3iLR_mxqQxlHJwN_31qQUm9skrd3gMiS9ZnDD0huwrr_bmTx-odrc6htQ0V_Tf2xqxvJOb_rMQhdL1UHaQGyfAcWKlcEsLSvwxDr4oy9CZGSCehOOs3UCcQV0KMWztaTdvnfWpDGSHY0eIJ_QVc_kDv1upbn1UIbZzYxt92u1rlw7aWK9Y3mGtChwWm517lvyzOERkLTkX_ES7qHWOeWM9g8YJAWC1bqDIlW1TK_fTeA')"></div>
+<div class="flex flex-1 flex-col justify-between p-5 md:flex-row">
+<div class="flex-1">
+<h3 class="text-xl font-bold">Phòng Suite</h3>
+<p class="mt-1 flex items-center gap-1 text-sm text-text-light/70 dark:text-text-dark/70"><span class="material-symbols-outlined text-sm">location_on</span>Tầng 5, KKT Hotel</p>
+<div class="mt-2 flex items-center text-secondary">
+<span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span>
+<span class="ml-2 text-sm text-text-light/70 dark:text-text-dark/70">(5.0/5)</span>
+</div>
+<p class="mt-3 text-sm text-text-light/80 dark:text-text-dark/80">Phòng rộng rãi với không gian riêng biệt, tiện nghi cao cấp.</p>
+</div>
+<div class="mt-4 flex flex-col items-start text-right md:mt-0 md:items-end">
+<p class="text-2xl font-bold text-primary">3.000.000 VNĐ<span class="text-base font-normal text-text-light/70 dark:text-text-dark/70">/đêm</span></p>
+<p class="text-sm text-text-light/60 dark:text-text-dark/60">Bao gồm thuế và phí</p>
+<button class="mt-4 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-sm font-bold text-white transition-opacity hover:opacity-90">Xem chi tiết</button>
+</div>
+</div>
+</div>
+<div class="liquid-glass flex flex-col overflow-hidden rounded-xl shadow-lg transition-shadow duration-300 hover:shadow-2xl md:flex-row">
+<div class="h-60 w-full bg-cover bg-center md:h-auto md:w-1/3" data-alt="A cozy boutique hotel lobby in the Latin Quarter" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCmK_M01VF8acAG3mbzsZ8-dT6qoxIkFA_pMKxa4WHxkSpt-TolEvJ5Rmch4trGio4vWtaHJ72k7jgKlZ1k0v--GJAx1pbl5Y7ysDCrZcsVEvnUR-3QF2zIZ399tILHdnpnnBdoH_wcSxFytugp1ZZ11N0NZVIzvelQyep1-TOZA5leCe-9Gg3qHWcyKckvzhxoyqmHryPOGCrFbbGPMg-aCqfWZev8ykIJYh5IK4Ri46O23-rndhSuosp4ill4UeXr7RY96rC_O3s')"></div>
+<div class="flex flex-1 flex-col justify-between p-5 md:flex-row">
+<div class="flex-1">
+<h3 class="text-xl font-bold">Phòng Standard</h3>
+<p class="mt-1 flex items-center gap-1 text-sm text-text-light/70 dark:text-text-dark/70"><span class="material-symbols-outlined text-sm">location_on</span>Tầng 2, KKT Hotel</p>
+<div class="mt-2 flex items-center text-secondary">
+<span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span><span class="material-symbols-outlined text-base">star</span>
+<span class="ml-2 text-sm text-text-light/70 dark:text-text-dark/70">(4.0/5)</span>
+</div>
+<p class="mt-3 text-sm text-text-light/80 dark:text-text-dark/80">Phòng tiện nghi đầy đủ, phù hợp cho mọi đối tượng khách hàng.</p>
+</div>
+<div class="mt-4 flex flex-col items-start text-right md:mt-0 md:items-end">
+<p class="text-2xl font-bold text-primary">1.000.000 VNĐ<span class="text-base font-normal text-text-light/70 dark:text-text-dark/70">/đêm</span></p>
+<p class="text-sm text-text-light/60 dark:text-text-dark/60">Bao gồm thuế và phí</p>
+<button class="mt-4 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-5 bg-primary text-sm font-bold text-white transition-opacity hover:opacity-90">Xem chi tiết</button>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-center">
+<nav class="flex items-center gap-2">
+<a class="flex h-9 w-9 items-center justify-center rounded-lg border border-neutral-light/70 text-text-light/70 dark:border-neutral-dark/70 dark:text-text-dark/70" href="#"><span class="material-symbols-outlined text-xl">chevron_left</span></a>
+<a class="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-white" href="#">1</a>
+<a class="flex h-9 w-9 items-center justify-center rounded-lg hover:bg-neutral-light/50 dark:hover:bg-neutral-dark/50" href="#">2</a>
+<a class="flex h-9 w-9 items-center justify-center rounded-lg hover:bg-neutral-light/50 dark:hover:bg-neutral-dark/50" href="#">3</a>
+<span class="text-text-light/70 dark:text-text-dark/70">...</span>
+<a class="flex h-9 w-9 items-center justify-center rounded-lg hover:bg-neutral-light/50 dark:hover:bg-neutral-dark/50" href="#">10</a>
+<a class="flex h-9 w-9 items-center justify-center rounded-lg border border-neutral-light/70 text-text-light/70 dark:border-neutral-dark/70 dark:text-text-dark/70" href="#"><span class="material-symbols-outlined text-xl">chevron_right</span></a>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-neutral-light/50 dark:bg-neutral-dark/50">
+<div class="container mx-auto max-w-7xl px-4 py-12">
+<div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+<div class="col-span-2 md:col-span-1">
+<div class="flex items-center gap-2">
+<div class="text-primary size-7">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"></path></svg>
+</div>
+<h2 class="text-xl font-bold">KKT</h2>
+</div>
+<p class="mt-4 text-sm text-text-light/70 dark:text-text-dark/70">Đối tác cuối cùng của bạn trong việc tìm kiếm kỳ nghỉ hoàn hảo cho chuyến đi của bạn.</p>
+</div>
+<div>
+<h4 class="font-bold">Công ty</h4>
+<ul class="mt-4 space-y-2 text-sm">
+<li><a class="hover:text-primary" href="#">Về chúng tôi</a></li>
+<li><a class="hover:text-primary" href="#">Tuyển dụng</a></li>
+<li><a class="hover:text-primary" href="#">Báo chí</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold">Hỗ trợ</h4>
+<ul class="mt-4 space-y-2 text-sm">
+<li><a class="hover:text-primary" href="#">Liên hệ</a></li>
+<li><a class="hover:text-primary" href="#">Câu hỏi thường gặp</a></li>
+<li><a class="hover:text-primary" href="#">Trung tâm trợ giúp</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold">Pháp lý</h4>
+<ul class="mt-4 space-y-2 text-sm">
+<li><a class="hover:text-primary" href="#">Điều khoản dịch vụ</a></li>
+<li><a class="hover:text-primary" href="#">Chính sách bảo mật</a></li>
+</ul>
+</div>
+</div>
+<div class="mt-12 border-t border-neutral-light pt-8 text-center text-sm text-text-light/60 dark:border-neutral-dark dark:text-text-dark/60">
+<p>© 2024 KKT. Đã đăng ký bản quyền.</p>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

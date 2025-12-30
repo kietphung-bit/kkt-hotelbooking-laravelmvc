@@ -1,0 +1,78 @@
+/* Đăng ký - Custom Styles */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Background animations */
+.animated-bg-circle-1 {
+    animation: spin 20s linear infinite;
+}
+
+.animated-bg-circle-2 {
+    animation: spin 20s linear infinite reverse;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Form container styles */
+.register-form-container {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+/* Input focus effects */
+.form-input:focus {
+    outline: none;
+    border-color: #007BFF;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Button hover effects */
+.btn-primary {
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 123, 255, 0.4);
+}
+
+/* Icon styles */
+.material-symbols-outlined {
+    user-select: none;
+}
+
+/* Header backdrop blur */
+.header-blur {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+/* Password strength indicator */
+.password-strength {
+    height: 4px;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.password-strength.weak {
+    width: 33%;
+    background-color: #ff4444;
+}
+
+.password-strength.medium {
+    width: 66%;
+    background-color: #ffbb33;
+}
+
+.password-strength.strong {
+    width: 100%;
+    background-color: #00C851;
+}

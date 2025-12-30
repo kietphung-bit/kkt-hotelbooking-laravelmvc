@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hỗ trợ khách hàng - Hotel Booking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Plus Jakarta Sans", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="fixed top-0 left-0 w-full h-full bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100 dark:from-blue-900/30 dark:via-purple-900/30 dark:to-pink-900/30 -z-10"></div>
+<header class="sticky top-0 z-50 flex items-center justify-center liquid-glass">
+<div class="flex w-full max-w-7xl items-center justify-between px-4 py-3 md:px-6">
+<div class="flex items-center gap-4">
+<a href="../Trangchu/code.html" class="flex items-center gap-4">
+<div class="text-primary size-7">
+<svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"></path></svg>
+</div>
+<h2 class="text-xl font-bold tracking-tighter text-text-light dark:text-text-dark">KKT</h2>
+</a>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="../Trangchu/code.html">Trang chủ</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="../Trangtimkiem/code.html">Tìm kiếm</a>
+<a class="text-sm font-bold text-primary" href="code.html">Hỗ trợ</a>
+<a class="text-sm font-medium hover:text-primary dark:hover:text-primary" href="../trang_về_chúng_tôi/code.html">Về chúng tôi</a>
+</nav>
+<div class="flex items-center gap-2">
+<a href="../Dangnhap/code.html" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 text-sm font-bold border border-neutral-light dark:border-neutral-dark hover:bg-neutral-light/50 dark:hover:bg-neutral-dark/50">
+<span class="truncate">Đăng nhập</span>
+</a>
+<a href="../Dangky/code.html" class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold transition-opacity hover:opacity-90">
+<span class="truncate">Đăng ký</span>
+</a>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+<div class="mx-auto max-w-5xl">
+<div class="text-center mb-12 sm:mb-16">
+<div class="flex flex-col gap-4">
+<h1 class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] sm:text-5xl">Chúng tôi có thể giúp gì cho bạn?</h1>
+<h2 class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal sm:text-lg">Tìm kiếm câu trả lời hoặc liên hệ trực tiếp với chúng tôi.</h2>
+</div>
+<label class="mt-8 flex flex-col min-w-40 h-14 w-full max-w-[560px] mx-auto sm:h-16">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-lg">
+<div class="text-slate-500 dark:text-slate-400 flex bg-white dark:bg-slate-800/80 items-center justify-center pl-4 sm:pl-5 rounded-l-xl border border-r-0 border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-y border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 h-full placeholder:text-slate-500 dark:placeholder:text-slate-400 px-2 text-sm font-normal leading-normal sm:text-base" placeholder="Nhập từ khóa của bạn..." value=""/>
+<div class="flex items-center justify-center rounded-r-xl border-l-0 border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 pr-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 sm:h-12 sm:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] sm:text-base">
+<span class="truncate">Tìm kiếm</span>
+</button>
+</div>
+</div>
+</label>
+</div>
+<div class="glassmorphism rounded-xl p-4 sm:p-8">
+<section>
+<h2 class="text-slate-800 dark:text-white text-xl sm:text-[22px] font-bold leading-tight tracking-[-0.015em] mb-4">Liên hệ nhanh</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<div class="flex flex-1 gap-3 rounded-lg border border-white/50 dark:border-white/20 bg-white/30 dark:bg-slate-800/30 p-4 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">phone</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-800 dark:text-white text-base font-bold leading-tight">Gọi điện thoại</h3>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-normal leading-normal">Hỗ trợ 24/7</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-white/50 dark:border-white/20 bg-white/30 dark:bg-slate-800/30 p-4 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">mail</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-800 dark:text-white text-base font-bold leading-tight">Gửi Email</h3>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-normal leading-normal">Phản hồi trong 24 giờ</p>
+</div>
+</div>
+<div class="flex flex-1 gap-3 rounded-lg border border-white/50 dark:border-white/20 bg-white/30 dark:bg-slate-800/30 p-4 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">chat</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-800 dark:text-white text-base font-bold leading-tight">Chat trực tuyến</h3>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-normal leading-normal">Bắt đầu Chat</p>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-10">
+<h2 class="text-slate-800 dark:text-white text-xl sm:text-[22px] font-bold leading-tight tracking-[-0.015em] mb-5">Các câu hỏi thường gặp</h2>
+<div class="flex flex-col lg:flex-row gap-8">
+<div class="flex lg:flex-col overflow-x-auto lg:overflow-x-visible -mx-4 px-4 lg:mx-0 lg:px-0">
+<ul class="flex lg:flex-col gap-2 whitespace-nowrap lg:w-48">
+<li><button class="w-full text-left px-4 py-2 rounded-lg text-sm font-semibold bg-primary text-white">Đặt phòng</button></li>
+<li><button class="w-full text-left px-4 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-white/40 dark:hover:bg-slate-800/40">Thanh toán</button></li>
+<li><button class="w-full text-left px-4 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-white/40 dark:hover:bg-slate-800/40">Hủy phòng</button></li>
+<li><button class="w-full text-left px-4 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-white/40 dark:hover:bg-slate-800/40">Tài khoản</button></li>
+</ul>
+</div>
+<div class="flex-1 space-y-3">
+<details class="group rounded-lg bg-white/30 dark:bg-slate-800/30 p-4 border border-white/50 dark:border-white/20" open="">
+<summary class="flex cursor-pointer items-center justify-between font-semibold text-slate-800 dark:text-white list-none">
+                      Làm thế nào để đặt phòng khách sạn?
+                      <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-sm text-slate-600 dark:text-slate-300">
+                      Bạn có thể dễ dàng đặt phòng bằng cách sử dụng thanh tìm kiếm trên trang chủ của chúng tôi. Chỉ cần nhập điểm đến, ngày nhận phòng và trả phòng, và số lượng khách, sau đó nhấp vào "Tìm kiếm".
+                    </p>
+</details>
+<details class="group rounded-lg bg-white/30 dark:bg-slate-800/30 p-4 border border-white/50 dark:border-white/20">
+<summary class="flex cursor-pointer items-center justify-between font-semibold text-slate-800 dark:text-white list-none">
+                      Tôi có thể thay đổi ngày đặt phòng không?
+                      <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-sm text-slate-600 dark:text-slate-300">
+                      Có, bạn có thể thay đổi ngày đặt phòng của mình tùy thuộc vào chính sách của khách sạn. Vui lòng truy cập mục "Quản lý đặt phòng" và nhập mã đặt phòng của bạn để xem các tùy chọn có sẵn.
+                    </p>
+</details>
+<details class="group rounded-lg bg-white/30 dark:bg-slate-800/30 p-4 border border-white/50 dark:border-white/20">
+<summary class="flex cursor-pointer items-center justify-between font-semibold text-slate-800 dark:text-white list-none">
+                      Chính sách hủy phòng là gì?
+                      <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-sm text-slate-600 dark:text-slate-300">
+                      Chính sách hủy phòng khác nhau tùy theo từng khách sạn và loại phòng bạn đã chọn. Thông tin chi tiết về chính sách hủy sẽ được hiển thị trong quá trình đặt phòng và trong email xác nhận của bạn.
+                    </p>
+</details>
+</div>
+</div>
+</section>
+</div>
+<section class="mt-12">
+<div class="glassmorphism rounded-xl p-4 sm:p-8">
+<div class="max-w-2xl mx-auto">
+<h2 class="text-slate-800 dark:text-white text-xl sm:text-[22px] font-bold leading-tight tracking-[-0.015em] mb-1 text-center">Gửi yêu cầu hỗ trợ</h2>
+<p class="text-slate-600 dark:text-slate-300 text-sm text-center mb-6">Điền vào biểu mẫu dưới đây và chúng tôi sẽ liên hệ lại với bạn sớm nhất.</p>
+<form class="space-y-5">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div>
+<label class="font-medium text-slate-700 dark:text-slate-300 text-sm" for="name">Họ và Tên</label>
+<input class="form-input mt-1.5 w-full rounded-lg border-white/50 dark:border-white/20 bg-white/30 dark:bg-slate-800/30 text-slate-900 dark:text-white placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:ring-primary/50 focus:border-primary" id="name" placeholder="Nhập họ và tên của bạn" type="text"/>
+</div>
+<div>
+<label class="font-medium text-slate-700 dark:text-slate-300 text-sm" for="email">Email</label>
+<input class="form-input mt-1.5 w-full rounded-lg border-white/50 dark:border-white/20 bg-white/30 dark:bg-slate-800/30 text-slate-900 dark:text-white placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:ring-primary/50 focus:border-primary" id="email" placeholder="Nhập địa chỉ email" type="email"/>
+</div>
+</div>
+<div>
+<label class="font-medium text-slate-700 dark:text-slate-300 text-sm" for="subject">Chủ đề</label>
+<input class="form-input mt-1.5 w-full rounded-lg border-white/50 dark:border-white/20 bg-white/30 dark:bg-slate-800/30 text-slate-900 dark:text-white placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:ring-primary/50 focus:border-primary" id="subject" placeholder="Chủ đề tin nhắn của bạn" type="text"/>
+</div>
+<div>
+<label class="font-medium text-slate-700 dark:text-slate-300 text-sm" for="message">Nội dung tin nhắn</label>
+<textarea class="form-textarea mt-1.5 w-full rounded-lg border-white/50 dark:border-white/20 bg-white/30 dark:bg-slate-800/30 text-slate-900 dark:text-white placeholder:text-slate-500 dark:placeholder:text-slate-400 focus:ring-primary/50 focus:border-primary" id="message" placeholder="Nội dung bạn cần hỗ trợ..." rows="4"></textarea>
+</div>
+<div class="flex flex-col items-center">
+<button class="flex w-full sm:w-auto min-w-[120px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold tracking-[0.015em]" type="submit">
+<span class="material-symbols-outlined">send</span>
+<span class="truncate">Gửi</span>
+</button>
+<div class="mt-4 flex items-center gap-2 rounded-lg bg-green-100/50 dark:bg-green-900/30 p-3 text-sm text-green-800 dark:text-green-200 border border-green-200 dark:border-green-500/30 opacity-0" role="alert">
+<span class="material-symbols-outlined">check_circle</span>
+<span>Yêu cầu của bạn đã được gửi thành công!</span>
+</div>
+</div>
+</form>
+</div>
+</div>
+</section>
+</div>
+</main>
+</body></html>

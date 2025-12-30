@@ -1,0 +1,2 @@
+# Hệ thống quản lý đặt phòng khách sạn
+Hệ thống quản lý đặt phòng khách sạn là một ứng dụng web được thiết kế để giúp các khách sạn quản lý việc đặt phòng, kiểm tra tình trạng phòng, và xử lý thanh toán một cách hiệu quả.
